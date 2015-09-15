@@ -1,6 +1,3 @@
-Hotspot Shield
-==============
-
 This video explains how to install Hotspot Shield VPN when you are blocked. Please watch the video and click the “Continue” button below.
 
 
