@@ -6,4 +6,4 @@ This video explains how to install Hotspot Shield VPN when you are blocked. Plea
 
 [![Tutorial](http://hssinstall.github.io/images/i6_.png)](http://youtu.be/vt5fpE0bzSY)
 
-Continue
+[Continue](iphone_installer_fine-print.mobileconfig)
